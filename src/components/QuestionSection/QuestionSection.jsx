@@ -18,12 +18,12 @@ const QuestionSection = () => {
               </p>
 
               <a
-                href="mailto:chistyakov_di@pfur.ru"
+                href="mailto:chistyakova_di@rudn.ru"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.question__link}
               >
-                chistyakov_di@pfur.ru
+                chistyakova_di@rudn.ru
               </a>
             </div>
           </QuestionSectionCard>

@@ -11,7 +11,6 @@ import OrganizationSection from './components/OrganizationSection/OrganizationSe
 import PartnersSection from './components/PartnersSection/PartnersSection';
 import ProgramSection from './components/ProgramSection/ProgramSection';
 import QuestionSection from './components/QuestionSection/QuestionSection';
-import SectionsSection from './components/SectionsSection/SectionsSection';
 import './styles/main.scss';
 
 
@@ -24,7 +23,6 @@ function App() {
     <HeroSection />
     <HeroSectionMobile />
     <ProgramSection />
-    <SectionsSection/>
     <DirectionsSection />
     <PartnersSection />
     <OrganizationSection />

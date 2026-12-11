@@ -1,13 +1,7 @@
-import React from "react";
 import styles from "./ProgramSection.module.scss";
 import ProgramSmallCard from "./ProgramSmallCard/ProgramSmallCard";
 import ProgramButton from "./ProgramButton/ProgramButton";
 import ProgramBigCard from "./ProgrammBigCard/ProgramBigCard";
-import ProgramSpeakersCard from "./ProgramSpeakers/ProgramSpeakersCard/ProgramSpeakersCard";
-import ProgramSpeakers, {
-  speakersData,
-  speakersDataPart2,
-} from "./ProgramSpeakers/ProgramSpeakers";
 import Title from "../Title/Title";
 
 const ProgramSection = () => {
@@ -19,75 +13,70 @@ const ProgramSection = () => {
 
           <div className={styles.program__sections}>
             <div className={styles.program__section}>
-              <ProgramSmallCard className="myCustomClass">
-        
-
-                  <h3 className={`${styles.program__sectionTitle} ${styles.program__container}`}>11:00-12:00</h3>
-
-                <ProgramButton >РЕГИСТРАЦИЯ
-
-                </ProgramButton>
-
-                <span className={styles.program__span}></span>
+              <ProgramSmallCard className={styles.program__eventCard}>
+                <h3 className={styles.program__sectionTitle}>9:00–10:00</h3>
+                <ProgramButton>РЕГИСТРАЦИЯ</ProgramButton>
               </ProgramSmallCard>
+            </div>
 
-              <ProgramBigCard>
-                <h3 className={`${styles.program__sectionTitle} ${styles.program__container}`}>12:00-13:15</h3>
-
+            <div className={styles.program__section}>
+              <ProgramBigCard className={styles.program__eventCard}>
+                <h3 className={styles.program__sectionTitle}>10:00–11:15</h3>
                 <div className={styles.program__sectionContainer}>
                   <ProgramButton>ПАНЕЛЬНАЯ ДИСКУССИЯ</ProgramButton>
-
                   <p>Цифровые технологии для бизнеса</p>
                 </div>
-
-                <span className={styles.program__span}></span>
-
-                <div className={styles.program__container}>
-                  <h3 className={`${styles.program__sectionTitle} ${styles.program__sectionMobile}`}>СПИКЕРЫ</h3>
-
-                  <div>
-                    <ProgramSpeakers data={speakersData} />
-                  </div>
+                <div className={styles.program__details}>
+                  <p>Место: конференц-зал экономического факультета.</p>
+                  <p>Модератор — Назюта; спикеры — Квашин, Островская.</p>
                 </div>
               </ProgramBigCard>
             </div>
 
-            <div className={styles.program__sectionPart2}>
-              <ProgramBigCard>
-                <h3 className={`${styles.program__sectionTitle} ${styles.program__container}`}>13:30-14:30</h3>
+            <div className={styles.program__section}>
+              <ProgramSmallCard className={styles.program__eventCard}>
+                <h3 className={styles.program__sectionTitle}>11:15–11:30</h3>
+                <ProgramButton>ПЕРЕРЫВ</ProgramButton>
+              </ProgramSmallCard>
+            </div>
 
+            <div className={styles.program__section}>
+              <ProgramBigCard className={styles.program__eventCard}>
+                <h3 className={styles.program__sectionTitle}>11:30–13:00</h3>
                 <div className={styles.program__sectionContainer}>
                   <ProgramButton>ПАНЕЛЬНАЯ ДИСКУССИЯ</ProgramButton>
-
-                  <p>Цифровые технологии в сфере индустрии гостеприимства</p>
+                  <p>
+                    Цифровые технологии в сфере туризма и индустрии
+                    гостеприимства
+                  </p>
                 </div>
-
-                <span className={styles.program__span}></span>
-
-                <div className={styles.program__container}>
-                  <h3 className={`${styles.program__sectionTitle} ${styles.program__sectionMobile}`}>СПИКЕРЫ</h3>
-
-                  <div>
-                    <ProgramSpeakers data={speakersDataPart2} />
-                  </div>
+                <div className={styles.program__details}>
+                  <p>Место: конференц-зал экономического факультета.</p>
+                  <p>
+                    Модератор — Константиниди Христофор; спикер — Гернеший.
+                  </p>
                 </div>
               </ProgramBigCard>
             </div>
 
-            <div className={styles.program__sectionSmall}>
-              <ProgramSmallCard className="myCustomClass">
-                <h3 className={`${styles.program__sectionTitle} ${styles.program__container}`}>14:30-15:00</h3>
-
-                <ProgramButton>КОФЕ-БРЕЙК</ProgramButton>
-                <span className={styles.program__span}></span>
+            <div className={styles.program__section}>
+              <ProgramSmallCard className={styles.program__eventCard}>
+                <h3 className={styles.program__sectionTitle}>13:00–13:30</h3>
+                <ProgramButton>ПЕРЕРЫВ</ProgramButton>
               </ProgramSmallCard>
+            </div>
 
-              <ProgramSmallCard className="myCustomClass">
-                <h3 className={`${styles.program__sectionTitle} ${styles.program__container}`}>15:00-18:00</h3>
-
-                <ProgramButton>РАБОТА ПО СЕКЦИЯМ</ProgramButton>
-                <span className={styles.program__span}></span>
-              </ProgramSmallCard>
+            <div className={styles.program__section}>
+              <ProgramBigCard className={styles.program__eventCard}>
+                <h3 className={styles.program__sectionTitle}>13:30–14:50</h3>
+                <div className={styles.program__sectionContainer}>
+                  <ProgramButton>МОЛОДЕЖНАЯ СЕКЦИЯ</ProgramButton>
+                  <p>Цифровые технологии в управлении</p>
+                </div>
+                <div className={styles.program__details}>
+                  <p>Место: зал № 1.</p>
+                </div>
+              </ProgramBigCard>
             </div>
           </div>
         </div>
