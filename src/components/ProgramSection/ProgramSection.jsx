@@ -56,19 +56,16 @@ const ProgramSection = () => {
         <div id="program" className={styles.program__container}>
           <Title className={styles.program__title}>ПРОГРАММА КОНФЕРЕНЦИИ</Title>
 
-          <ol
-            className={styles.program__sections}
-            aria-label="Расписание конференции"
-          >
+          <div className={styles.program__sections}>
             {programItems.map((item) => {
               const Card =
                 item.card === "small" ? ProgramSmallCard : ProgramBigCard;
 
               return (
-                <li key={item.time}>
+                <div className={styles.program__section} key={item.time}>
                   <Card className={styles.program__eventCard}>
                     <h3 className={styles.program__sectionTitle}>
-                      <span>{item.time}</span>
+                      {item.time}
                     </h3>
                     {item.title ? (
                       <>
@@ -86,10 +83,10 @@ const ProgramSection = () => {
                       <ProgramButton>{item.label}</ProgramButton>
                     )}
                   </Card>
-                </li>
+                </div>
               );
             })}
-          </ol>
+          </div>
         </div>
       </div>
     </div>
