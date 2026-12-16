@@ -94,7 +94,7 @@ const DirectionsSection = () => {
                 href="https://disk.yandex.ru/i/Ypwq4nscC2HmfA"
               />
 
-              <p>Сборник материалов конференции будет размещен в РИНЦ</p>
+              <p>Материалы конференции будут размещены в сборнике РИНЦ, журнале ВАК</p>
             </div>
           </div>
         </div>

@@ -36,7 +36,7 @@ const OrganizationSection = () => {
                 <li className={styles.organization__listElement}>
                   <strong>Зам. председателя</strong>
                   <span className={styles.organization__listSpan}>
-                    заместитель директора ВШУ
+                    заместитель директора ВШУ, к.э.н.
                   </span>
                   <p className={styles.organization__listParagraph}>
                     Абуева Милана Магомед-Салиевна
