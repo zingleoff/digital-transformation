@@ -93,7 +93,7 @@ export const speakersDataPart2 = [
     name: "Гербер Константин Александрович",
     src: gerber,
     alt: "Гербер Константин Александрович",
-    text: ["HRS"],
+    text: ["Директор по продукту системы Sonata PMS HRS"],
   },
   {
     name: "Андреев Валентин Александрович",
