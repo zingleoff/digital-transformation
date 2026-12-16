@@ -6,7 +6,6 @@ import SM from "../../assets/images/PartnersSection/sm.png";
 import travelline from "../../assets/images/PartnersSection/travelline.png";
 import WB from "../../assets/images/PartnersSection/wb.png";
 import Softline from "../../assets/images/PartnersSection/softline.png";
-import Tutu from "../../assets/images/PartnersSection/tutu.png";
 
 const PartnersSection = () => {
   const partners1 = [
@@ -15,7 +14,6 @@ const PartnersSection = () => {
     { src: SM, alt: "SM", className: styles.specialLogo3 },
     { src: WB, alt: "Wildberries", className: styles.partner__img },
     { src: Softline, alt: "Softline", className: styles.specialLogo2 },
-    { src: Tutu, alt: "Туту.ру", className: styles.specialLogo2 },
   ];
 
   
