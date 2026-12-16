@@ -96,7 +96,7 @@ digital-transformation/
 ## 🌐 Деплой
 
 Сайт развернут на GitHub Pages и доступен по адресу:
-**https://sagderovkamalit.github.io/digital-transformation**
+**https://zingleoff.github.io/digital-transformation**
 
 Официальный сайт конференции:
 **https://dt.rudn.ru/**
