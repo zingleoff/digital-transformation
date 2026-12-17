@@ -1,6 +1,6 @@
 import kvashin from "../../../assets/images/ProgramSpeakers/Квашин_Александ.png";
 import ostrovskaya from "../../../assets/images/ProgramSpeakers/Островская_Анна.png";
-import andreev from "../../../assets/images/ProgramSpeakers/Андреев.png";
+import pustov from "../../../assets/images/ProgramSpeakers/Пустов.png";
 import gerber from "../../../assets/images/ProgramSpeakers/Гербер.png";
 import gernehiy from "../../../assets/images/ProgramSpeakers/Гернеший_Василий.png";
 import nazyuta from "../../../assets/images/ProgramSpeakers/Назюта_Сергей.jpg";
@@ -97,10 +97,10 @@ export const speakersDataPart2 = [
     text: ["Директор по продукту системы Sonata PMS HRS"],
   },
   {
-    name: "Андреев Валентин Александрович",
-    src: andreev,
-    alt: "Андреев Валентин Александрович",
-    text: ["Генеральный директор «Погнали!»"],
+    name: "Пустов Леонид Юрьевич",
+    src: pustov,
+    alt: "Пустов Леонид Юрьевич",
+    text: ["Основатель сообщества Travel Startups, руководитель комиссии по стартапам РСТ"],
   },
   {
     name: "Никишин Дмитрий Евгеньевич",
