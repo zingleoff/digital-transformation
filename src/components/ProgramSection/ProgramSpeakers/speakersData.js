@@ -11,6 +11,7 @@ import nikishin from "../../../assets/images/ProgramSpeakers/nikishin.jpg";
 import lapikov from "../../../assets/images/ProgramSpeakers/lapikov.jpeg";
 import kochetkova from "../../../assets/images/ProgramSpeakers/kochetkova1.jpg";
 import lihachev from "../../../assets/images/ProgramSpeakers/lihachev v2.jpg";
+import sokolenko from "../../../assets/images/ProgramSpeakers/Соколенко_Алексей_Олегович.png";
 
 // Порядок массивов определяет последовательность карточек в программе.
 export const speakersData = [
@@ -42,10 +43,10 @@ export const speakersData = [
     text: ["Директор департамента образования и науки RWB (Russ&Wildberries)"],
   },
   {
-    name: "Представитель Сбер",
-    src: null,
-    alt: "Представитель Сбер",
-    text: [],
+    name: "Соколенко Алексей Олегович",
+    src: sokolenko,
+    alt: "Соколенко Алексей Олегович",
+    text: ["директор управления ИИ-трансформации и технологического развития клиентов Сбер"],
   },
   {
     name: "Лихачёв Сергей Александрович",
